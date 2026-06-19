@@ -95,13 +95,5 @@ python3 -m http.server 8080
 
 ---
 
-## Autores
-
-| Nome | GitHub |
-|---|---|
-| Allan Camargo | — |
-| Alyson Hian | [@AlysonVitalino](https://github.com/AlysonVitalino) |
-
----
 
 *Projeto acadêmico — Engenharia de Software, 2026.*
